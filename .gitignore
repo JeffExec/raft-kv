@@ -1,5 +1,5 @@
 # Binaries
-raft-kv
+/raft-kv
 *.exe
 *.dll
 *.so
