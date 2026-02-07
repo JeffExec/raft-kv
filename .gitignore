@@ -1,0 +1,34 @@
+# Binaries
+raft-kv
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Data directories
+data/
+/data
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug files
+__debug_bin
+
+# Temporary files
+*.tmp
+*.bak
